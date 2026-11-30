@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sora 2 Prompts with Sound: The Audio Layer Every Prompt Writer Needs | AIVideoPrompts</title>
+<meta name="description" content="Sora 2 generates dialogue, ambience and sound effects from your prompt — so good prompting now means directing sound too. The complete 2026 guide: audio-scripting formula, 8 copy-paste examples, and the mistakes killing your clips.">
+<link rel="canonical" href="https://nan-aivideoprompts.surge.sh/articles/sora-2-prompts-with-audio.html">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Sora 2 Prompts with Sound: The Audio Layer Every Prompt Writer Needs","author":{"@type":"Organization","name":"NAN Marketing Agency"},"datePublished":"2026-10-24","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://nan-aivideoprompts.surge.sh/articles/sora-2-prompts-with-audio.html"}}
+</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../index.html"><b>AI</b>VideoPrompts</a>
+<nav class="nav-links">
+<a href="../tools/prompt-library.html">Prompt Library</a>
+<a href="../tools/prompt-combiner.html">Prompt Combiner</a>
+<a href="../tools/prompt-checklist.html">Prompt Checklist</a>
+<a href="../guides/ai-video-prompts-2026.html">Guides</a>
+<a href="../blog/">Blog</a>
+</nav>
+</div></header>
+
+<section><div class="wrap">
+<div class="breadcrumb"><a href="../index.html">Home</a> › Articles › Sora 2 Prompts with Sound</div>
+<article class="prose">
+<h1>Sora 2 Prompts with Sound: The Audio Layer Every Prompt Writer Needs</h1>
+<p class="meta">Published October 24, 2026 · Refreshed November 30, 2026 · 10 min read</p>
+<p>The biggest shift in AI video prompting this year didn't come from a better visual model — it came from a quieter one. Sora 2 generated video <em>with synchronized sound</em>: dialogue, ambience, footsteps, weather, even music beds. The prompt writers who got the best results were the ones who stopped writing silent-movie scripts and started directing the audio too.</p>
+<p>Here's the problem: most Sora 2 prompts circulating online were written for the silent era. They describe the shot, the lighting, the camera — and say nothing about sound. The model then invents its own audio, which is how you get a tense horror scene with birdsong, or dialogue that sounds nothing like the character on screen. The fix is not complicated, but it is a genuine new skill: audio scripting inside the video prompt.</p>
+<p>This guide gives you the full formula — what to specify, how to write it so the model obeys, eight copy-paste audio-ready prompts, and the mistakes that are ruining everyone's Sora 2 audio.</p>
+
+<!-- Adsterra Banner 300x250 for nidaayesha.com - verified from Nida's own dashboard 2026-10-12 -->
+<script>
+atOptions = {
+  'key' : '99bbb8d1f41996e5ce9f8c14b86321a2',
+  'format' : 'iframe',
+  'height' : 250,
+  'width' : 300,
+  'params' : {}
+};
+</script>
+<script src="https://www.highrevenueformat.com/99bbb8d1f41996e5ce9f8c14b86321a2/invoke.js"></script>
+
+<h2>November 30, 2026 update: Sora 2 is shut down — the skill transfers</h2>
+<p><strong>The headline first: you can no longer paste these prompts into Sora 2.</strong> OpenAI shut the Sora 2 models and the Videos API down on September 24, 2026, and its own pages now say the Sora product is no longer available (the consumer app had already gone dark on April 26, 2026). OpenAI named no replacement and says no one-to-one replacement API exists. Reports of a possible Sora revival — talks with a startup team reported by The Information on October 12, 2026 — remain unconfirmed as of late November, and any return would be a professional tool, not the consumer app.</p>
+<p>That does not make this guide obsolete; it makes it portable. Every model that has taken Sora 2's place generates synchronized audio from the same kind of prompt: Google's Veo 3.1 and Gemini Omni Flash, Kling 4.0, Seedance 2.5 and MiniMax H3 all produce dialogue, ambience and effects in the same generation as the picture. The two-block structure in this guide — visual half, then audio half in the order dialogue → ambience → effects → music → mix — transfers verbatim. What changes is the arithmetic: Veo 3.1 clips run about 8 seconds, Gemini Omni Flash about 15 seconds through the API, Kling 4.0 up to 30 seconds in a single pass. Shorter clips mean shorter dialogue — one line per speaker still holds, but on an 8-second Veo clip that line should be under ten words, and the "five effects" ceiling drops to three. Sora 2's last published price was $0.10 a second at 720p; Veo 3.1 Lite now undercuts that at roughly $0.03 a second, so the audio-layer workflow is actually cheaper to practice on than it was in October.</p>
+<p>Two habits from the Sora 2 era are worth keeping, and one is worth dropping. Keep the two-pass workflow (lock the visual, then iterate only the audio block) and keep the remix habit — Veo 3.1 and Kling 4.0 both let you regenerate from a frame or extend a clip the way Sora 2's remix did. Drop the assumption that any one model will be around next quarter: the eight prompts below are written in plain shot language on purpose, so they survive the next shutdown too. If a tool disappears, the audio direction moves with you.</p>
+
+<h2>Why audio is now part of the prompt</h2>
+<p>Before Sora 2, the workflow was clear: generate video, add sound later. TTS narration, stock sound effects, a music bed in CapCut — the audio track was someone else's problem. Sora 2 collapsed that pipeline. The same prompt that builds the scene now also casts the voice, picks the room tone, and scores the moment.</p>
+<p>This is both an opportunity and a trap. Opportunity: a single well-written prompt can deliver a finished 15-second clip with dialogue and ambience that previously took an hour in post. Trap: every word of sound description you <em>don't</em> write is a decision you hand to the model — and the model defaults to generic.</p>
+<p>The practical rule: <strong>if you can hear it in the final video, it belongs in the prompt.</strong> That includes dialogue, voice tone, background ambience, key sound effects, and music — plus explicit silences.</p>
+
+<h2>The Audio Layer Formula</h2>
+<p>Write your prompt in two blocks: the visual half (everything you already know) and the audio half. The audio half follows this order:</p>
+<blockquote>DIALOGUE (who says what, how) → AMBIENCE (the room tone of the world) → SOUND EFFECTS (3–5 key sounds) → MUSIC (or explicit "no music") → MIX NOTES (what's loudest, what fades)</blockquote>
+
+<h3>1. Dialogue: cast the voice in words</h3>
+<p>Never write "a man speaks." Sora 2 can sync convincing dialogue to a character, but it needs direction — the same direction you'd give an actor. Specify: the speaker (age, gender, energy), the exact line in quotes, and the delivery in brackets.</p>
+<div class="prompt-example">"A woman in her 30s, warm and slightly breathless, says: 'We made it — just before the storm.' [relieved, quiet laugh at the end]"</div>
+<p>Brackets are your director's notes. Models respond well to short delivery tags: <em>[whispered]</em>, <em>[deadpan]</em>, <em>[overlapping excited]</em>, <em>[voice breaking]</em>. Keep each line short — one sentence per speaker per clip. Long monologues inside short clips are the #1 cause of garbled AI speech.</p>
+
+<h3>2. Ambience: set the room tone</h3>
+<p>Ambience is what the scene sounds like when nobody is talking. It's the difference between a video that feels <em>placed</em> and one that feels floating. One clause is enough:</p>
+<div class="prompt-example">"…soft rain on a tin roof, distant city hum, the room tone of a small kitchen."</div>
+<p>Concrete nouns beat adjectives. "Cafe ambience" is vague; "espresso machine hissing, cutlery clinking, low chatter" gives the model mixable ingredients.</p>
+
+<h3>3. Sound effects: pick 3–5, in order</h3>
+<p>List only the sounds that matter, in the order they happen. This doubles as a timing instruction — the model tends to sequence effects in the order you list them:</p>
+<div class="prompt-example">"Sound effects in sequence: key turning in the lock, door creak, kettle whistle building, ceramic mug set down on wood."</div>
+<p>Five is the ceiling. Beyond that, the model starts dropping sounds or blending them into mush.</p>
+
+<h3>4. Music: specify, or ban it</h3>
+<p>This is the step everyone skips. If you don't mention music, Sora 2 may score your scene itself — often with the most generic choice imaginable. Either direct it ("subtle acoustic guitar, hopeful") or explicitly forbid it ("no music"). "No music" is a legitimate, powerful music direction, especially for realism, ASMR-style clips, and documentary looks.</p>
+
+<h3>5. Mix notes: tell it what's loudest</h3>
+<p>End the audio block with one mixing sentence — what dominates, what sits back, what fades:</p>
+<div class="prompt-example">"Mix: dialogue clear and forward; rain low underneath; kettle whistle peaks then fades under the final line."</div>
+<p>Mix notes sound fussy, but they're what separates "a video with sound" from "a scene." Creators who add this line report dramatically fewer regenerations.</p>
+
+<h2>8 Copy-Paste Audio-Ready Prompts</h2>
+<p>Each prompt has a visual half and an audio half. Copy the whole block, tweak the bracketed parts, and paste into your video tool — Sora 2 itself shut down on September 24, 2026 (see the November 30 update above), but these prompts work as written in Veo 3.1, Kling 4.0, Gemini Omni Flash and Seedance 2.5.</p>
+
+<h3>1. The cozy product ad</h3>
+<div class="prompt-example">Warm macro shot, 50mm lens: barista's hands pouring latte art in a ceramic cup, morning window light, steam rising, slow push-in, shallow depth of field, cozy film grade.<br><br>AUDIO: Barista (woman, 20s, cheerful, slightly husky) says: "Oat milk, extra art — that's the house special." [warm, smiling]. Ambience: quiet cafe, espresso machine hissing softly. Effects in sequence: milk steaming, cup set on saucer, soft spoon clink. Music: none — let the cafe breathe. Mix: voice forward and clear, cafe sounds low underneath.</div>
+
+<h3>2. The thriller beat</h3>
+<div class="prompt-example">Low-angle night shot, anamorphic lens: lone figure crossing an empty parking lot under flickering fluorescents, slow lateral tracking, high contrast teal-and-orange grade, building tension.<br><br>AUDIO: No dialogue. Ambience: fluorescent hum, distant traffic, wind. Effects in sequence: footsteps on concrete (slow, deliberate), a car door slamming far off, wind gust rising. Music: low pulsing synth, barely audible, rising under the footsteps. Mix: footsteps loudest, synth felt more than heard.</div>
+
+<h3>3. The family vlog moment</h3>
+<div class="prompt-example">Handheld-style medium shot: dad lifting toddler onto his shoulders in a sunny park, genuine laughter, golden hour backlight, natural documentary grade.<br><br>AUDIO: Dad (man, 30s, warm) says: "Higher? Okay — hold on tight!" [laughing]. Toddler giggles. Ambience: park — birds, distant kids playing, light breeze in trees. Effects: grass footsteps, happy squeal. Music: no music. Mix: voices dominant, park ambience soft beneath.</div>
+
+<h3>4. The fantasy reveal</h3>
+<div class="prompt-example">Epic wide establishing shot: ancient stone archway opening onto a glowing valley, mist parting, tiny figure walking toward the light, slow aerial crane descent, cinematic fantasy grade.<br><br>AUDIO: No dialogue. Ambience: deep forest wind, distant waterfall. Effects in sequence: stone grinding as the archway opens, mist whoosh, a single low bell tone. Music: swelling orchestral strings with choir, wonder and awe. Mix: bell tone rings clear, strings rise to dominate the reveal.</div>
+
+<h3>5. The street-food documentary</h3>
+<div class="prompt-example">Close-up, 35mm: street vendor flipping noodles in a smoking wok, night market neon, shallow depth of field, handheld energy, saturated documentary grade.<br><br>AUDIO: Vendor (man, 50s, gravelly, energetic) calls: "Hot noodles — three minutes, best in the market!" [projected, proud]. Ambience: night market — crowd murmur, sizzling stalls, distant motorbikes. Effects in sequence: wok sizzle blast, metal spatula clanging, oil crackle. Music: none. Mix: vendor's call cuts through; sizzle loud and close.</div>
+
+<h3>6. The quiet horror</h3>
+<div class="prompt-example">Static tripod shot: empty hallway at 3 a.m., single swinging bulb, shadows stretching, slow zoom-in, desaturated cold grade.<br><br>AUDIO: No dialogue. Ambience: house settling — faint creaks, refrigerator hum two rooms away. Effects in sequence: bulb chain rattling softly, a floorboard creak off-camera, then five full seconds of near-silence. Music: no music — silence is the score. Mix: keep everything barely audible; the creak is the loudest thing in the clip.</div>
+
+<h3>7. The fitness reel</h3>
+<div class="prompt-example">Dynamic low-angle tracking shot: athlete sprinting up stadium stairs at dawn, sweat detail, motion blur on background, high-contrast energetic grade, 9:16 vertical framing.<br><br>AUDIO: No dialogue. Ambience: empty stadium, morning air. Effects in sequence: rhythmic footfalls on concrete, sharp exhale on every fourth step, distant city waking. Music: driving electronic beat, 128 BPM, motivational. Mix: beat and footfalls locked together, exhale audible on the drops.</div>
+
+<h3>8. The ASMR-style product shot</h3>
+<div class="prompt-example">Extreme macro, 100mm: hands slowly unboxing a matte-black gadget, soft studio lighting, every texture crisp, ultra-slow push-in, clean minimal grade.<br><br>AUDIO: No dialogue. Ambience: silent studio, faint room tone. Effects in sequence: cardboard flap lifting, tissue paper crinkle, protective film peeling (slow), device clicking into its stand. Music: no music. Mix: every effect close-mic'd and crisp; nothing competes.</div>
+
+<h2>The 6 Mistakes Killing Everyone's Sora 2 Audio</h2>
+<ul>
+<li><strong>No audio block at all.</strong> The single most common error. If you write zero sound words, you get the model's default mix — usually wrong for your scene.</li>
+<li><strong>Dialogue dumps.</strong> Three sentences of dialogue in a 10-second clip guarantees rushed, garbled speech. One line per speaker per clip.</li>
+<li><strong>Vague voice direction.</strong> "A man speaks" produces a generic voice. Age + energy + a delivery tag ("[tired, flat]") is the minimum for believable dialogue.</li>
+<li><strong>Forgetting to ban music.</strong> Silence and realism both require the explicit words "no music." The model's default is to score everything.</li>
+<li><strong>Effect soup.</strong> Listing twelve sound effects doesn't make a richer scene — it makes mush. Three to five, in order.</li>
+<li><strong>Ignoring the mix.</strong> Without a mix note, dialogue drowns in ambience or effects overpower the voice. One sentence fixes it.</li>
+</ul>
+
+<h2>Workflow: iterate the audio separately</h2>
+<p>Pro creators now do two passes. First, lock the visual: generate until the shot, motion, and look are right, ignoring the audio. Then freeze the visual half of the prompt and iterate <em>only</em> the audio block — rewriting delivery tags, reordering effects, adjusting the mix. Audio converges faster than visuals, so this two-pass approach burns fewer generations than rewriting the whole prompt each time.</p>
+<p>One more tip from the community: when a clip is almost perfect but one sound is wrong, remix with a targeted instruction ("keep everything, replace the birdsong with distant traffic") rather than starting over. Sora 2's remix preserved what worked; today's tools offer the same idea — Veo 3.1 and Kling 4.0 both let you regenerate from a frame or extend a clip instead of starting over.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Do I need to write audio descriptions for every Sora 2 prompt?</h3>
+<p>For any clip where sound matters — dialogue scenes, product ads, ambience-heavy mood pieces — yes. For abstract visuals or clips you'll mute and rescore anyway, you can skip it, though even "no audio needed, silent clip" is better than saying nothing. Note: Sora 2 itself shut down on September 24, 2026 — this advice now applies to any model that generates audio with video, such as Veo 3.1, Kling 4.0, Gemini Omni Flash and Seedance 2.5.</p>
+<h3>Can Sora 2 do multiple speakers talking over each other?</h3>
+<p>It can, but overlapping dialogue is unreliable. Write overlapping lines as sequential short exchanges instead — "A: [interrupting] Wait — / B: [talking over] I already —" rarely syncs cleanly. One speaker at a time is the safe rule for 2026 models.</p>
+<h3>Why does my dialogue sound robotic?</h3>
+<p>Usually one of three causes: the line is too long, the voice direction is missing (add age, energy, and a delivery tag), or the clip is too short for the words. Shorten the line first — it fixes the problem most of the time.</p>
+<h3>Should I still add music in post?</h3>
+<p>If you directed the music inside the prompt and it landed, no. If you banned music for realism, add your licensed track in the edit. The hybrid approach — Sora 2 for dialogue and effects, your editor for the final score — is what most serious creators actually ship.</p>
+
+<p>Build your visual half from 120+ ready-made prompts in our <a href="../tools/prompt-library.html">prompt library</a>, assemble audio + visual blocks with the <a href="../tools/prompt-combiner.html">prompt combiner</a>, and grade your finished prompt on the <a href="../tools/prompt-checklist.html">prompt checklist</a>. Curious how "AI" your finished clip looks to detection tools? Test it at <a href="https://aivideodetector.site" target="_blank" rel="noopener">aivideodetector.site</a>.</p>
+</article>
+</div></section>
+
+<footer class="site"><div class="wrap">
+<span>Built by <a href="https://nidaayesha.com" target="_blank" rel="noopener">NAN Marketing Agency</a></span>
+<span>Our sites: <a href="https://aivideodetector.site" target="_blank" rel="noopener">AI Video Detector</a> · <a href="https://epstopikpakistan.blogspot.com" target="_blank" rel="noopener">EpsTopik Pakistan</a></span>
+</div></footer>
+<!--nan-network-links:start-->
+<section style="max-width:72rem;margin:2.5rem auto 0;padding:1.25rem 1rem 0;border-top:1px solid #e5e7eb;" aria-label="More free tools">
+<p style="font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6b7280;margin:0 0 .6rem;">More free tools</p>
+<p style="font-size:.85rem;line-height:2;color:#4b5563;margin:0;"><a href="https://nan-aivideohindi.surge.sh" style="color:#4b5563;text-decoration:none;">AI Video Hindi</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-aipodcastvoice.surge.sh" style="color:#4b5563;text-decoration:none;">AIPodcastVoice</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-photovideo.surge.sh" style="color:#4b5563;text-decoration:none;">Free Photo to Video Maker 2026</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-texttovideo.surge.sh" style="color:#4b5563;text-decoration:none;">TextToVideoHub</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-ainarration.surge.sh" style="color:#4b5563;text-decoration:none;">AINarrationHub</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-multivoice.surge.sh" style="color:#4b5563;text-decoration:none;">MultilingualVoiceHub</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-freevideotools.surge.sh" style="color:#4b5563;text-decoration:none;">Free AI Video Tools 2026</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-videoprompts.surge.sh" style="color:#4b5563;text-decoration:none;">AIVideoPromptsPro</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-aivoiceover.surge.sh" style="color:#4b5563;text-decoration:none;">AI Voiceover Tools: Script Optimizer, Voice Find</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-videolength.surge.sh" style="color:#4b5563;text-decoration:none;">Best Video Length for TikTok 2026 (YouTube Short</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-talkingphoto.surge.sh" style="color:#4b5563;text-decoration:none;">TalkingPhotoMaker</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-aivoiceacting.surge.sh" style="color:#4b5563;text-decoration:none;">AIVoiceActing: AI Voice Acting Tools for Games &amp;</a></p>
+</section>
+<!--nan-network-links:end-->
+</body>
+</html>
