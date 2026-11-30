@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eleven Realtime Explained: The Single-Model Voice Agent Shift (October 2026)</title>
+<meta name="description" content="ElevenLabs launched Eleven Realtime on October 20, 2026: one speech-to-speech model that listens, thinks and talks. What Mini vs Max means, what it costs, and how to pick a voice generator now.">
+<link rel="canonical" href="https://nan-aivoicegen.surge.sh/articles/eleven-realtime-single-model-voice-agents-october-2026.html">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Eleven Realtime Explained: The Single-Model Voice Agent Shift (October 2026)","description":"ElevenLabs launched Eleven Realtime on October 20, 2026: one speech-to-speech model that listens, thinks and talks. What Mini vs Max means, what it costs, and how to pick a voice generator now.","author":{"@type":"Organization","name":"AIVoiceGeneratorHub"},"publisher":{"@type":"Organization","name":"AIVoiceGeneratorHub"},"datePublished":"2026-10-25","dateModified":"2026-11-30","mainEntityOfPage":{"@type":"WebPage","@id":"https://nan-aivoicegen.surge.sh/articles/eleven-realtime-single-model-voice-agents-october-2026.html"}}
+</script>
+</head>
+<body>
+<header class="site"><nav class="nav">
+<a class="logo" href="../index.html">🎙️ AIVoiceGeneratorHub</a>
+<div class="navlinks">
+<a href="../tools/text-to-speech-demo.html">TTS Demo</a>
+<a href="../tools/voice-tool-comparator.html">Compare Tools</a>
+<a href="../tools/voice-cost-calculator.html">Cost Calculator</a>
+<a href="../tools/use-case-finder.html">Find Your Fit</a>
+<a href="../guides/best-ai-voice-generators-2026.html">Guides</a>
+<a href="../blog/index.html">Blog</a>
+</div></nav></header>
+
+<div class="wrap">
+<article class="content">
+<p class="breadcrumb"><a href="../index.html">Home</a> › Articles › Eleven Realtime Explained</p>
+<h1>Eleven Realtime Explained: The Single-Model Voice Agent Shift (October 2026)</h1>
+<p><em>Published October 25, 2026 · Refreshed November 30, 2026 · 9-minute read</em></p>
+
+<p>For years, building a voice agent meant wiring together three separate systems: one to transcribe what the caller said, one to decide what to say back, and one to speak the answer out loud. Each piece could fail, each added delay, and getting them to feel like one natural conversation was a project in itself. In early November 2026, ElevenLabs collapsed that stack into a single model with the launch of Eleven Realtime — announced November 3, 2026, after a gradual rollout that began October 19 and completed on November 2 — and if you create anything with AI voices, the shift matters to you even if you never write a line of code. It changes which tools are worth your money, what "fast" means in voice AI, and where the market is heading next.</p>
+
+<p>This guide explains what actually launched, what the two versions (Mini and Max) are for, what the headline numbers do and don't prove, and how to choose a voice generator in this new landscape — with practical steps you can run on our free tools.</p>
+
+
+<div style="text-align:center;margin:28px 0;">
+<script>
+atOptions = {
+  'key' : '99bbb8d1f41996e5ce9f8c14b86321a2',
+  'format' : 'iframe',
+  'height' : 250,
+  'width' : 300,
+  'params' : {}
+};
+</script>
+<script src="https://www.highrevenueformat.com/99bbb8d1f41996e5ce9f8c14b86321a2/invoke.js"></script>
+</div>
+<h2>What launched in November 2026</h2>
+<p>Eleven Realtime is a family of speech-to-speech models: you speak, and the model replies in speech directly, without a separate transcription step in between. ElevenLabs launched two variants:</p>
+<ul>
+<li><b>Eleven Realtime v1 Mini</b> — the lower-cost option, built for natural, everyday conversations: assistants, teaching, interactive characters, and simple voice features on a website or app.</li>
+<li><b>Eleven Realtime v1 Max</b> — the heavier option, built for work where the agent must follow instructions, use software tools, and complete multi-step tasks, such as customer support or qualifying a caller.</li>
+</ul>
+<p>Both cover more than 90 languages and can draw on over 17,000 voices from ElevenLabs' library. Both are available through the ElevenAgents platform (the former Conversational AI, rebranded in the November 2 changelog) or through a Realtime API compatible with OpenAI's protocol, which matters because teams already built on that format can switch with less rework. Pricing is now public: $0.08 per connected minute for both tiers, plus language-model tokens — Mini at $0.20 per million input tokens and $6.00 per million output tokens, Max at $1.80 and $9.00 respectively (rates as published in November 2026; check the pricing page before budgeting).</p>
+
+<h2>Why "one model instead of three" is a real change</h2>
+<p>In the old pipeline, a caller pauses, the transcriber decides they have finished, the language model drafts a reply, and the voice model speaks it. Every handoff adds latency and a chance to misread the moment — the classic failure is an agent that talks over you, or waits awkwardly because it can't tell a real pause from a "mm-hmm." A speech-to-speech model handles turn-taking internally: according to ElevenLabs, Mini can tell when someone has finished speaking versus when they are just back-channelling.</p>
+<p>The practical payoff is responsiveness. ElevenLabs reports that audio starts after about 0.57 seconds for Max and 0.62 seconds for Mini on average. Those are company-reported figures, not independent measurements, but the direction is what matters: sub-second first audio is now the bar for a voice agent that feels alive rather than robotic. If you are evaluating any voice product this month, time its first audio yourself with a stopwatch — anything consistently over a second will feel sluggish to callers no matter how good the voice sounds.</p>
+
+<h2>What the benchmark numbers actually say</h2>
+<p>Two sets of numbers made headlines, and both deserve a careful read:</p>
+<ul>
+<li><b>Spoken reasoning:</b> on the Big Bench Audio spoken-reasoning test evaluated by Artificial Analysis on 1,000 questions, Max answered 98.8% correctly against 75.9% for Mini. That is a large gap — it says Max is genuinely much better at tasks that require understanding spoken questions and reasoning about them, not just sounding fluent.</li>
+<li><b>Software tool use:</b> ElevenLabs reports Max completing 87.1% of software tool tasks against 60.3% for Mini. Again, the gap is the story: if your agent needs to actually do things (look up an order, book a slot, update a record), Mini is likely to disappoint.</li>
+</ul>
+<p>Treat both figures as vendor-reported until independent replications appear. The honest takeaway is narrower but still useful: Mini and Max are not two sizes of the same product — they are different capability tiers, and picking the wrong one will cost you either in quality (Mini on a hard task) or in money (Max on a trivial one).</p>
+
+<h2>The context: Eleven v4 already tops the voice rankings</h2>
+<p>Eleven Realtime did not arrive out of nowhere. ElevenLabs' text-to-speech models Eleven v4 and Eleven v4 Turbo, released September 28, 2026, took the top two spots in Artificial Analysis' independent Provider Voice Arena on October 15, 2026, scoring 1,330 and 1,329 Elo points respectively — ahead of Alibaba's Qwen-Audio-3.1-TTS-Plus (1,296), Cartesia Sonic 3.6 (1,285) and Google's Gemini 3.8 Flash TTS (1,275).</p>
+<p>Read that ranking honestly: the one-point gap between v4 and v4 Turbo is meaningless (their confidence intervals almost fully overlap), so don't pay a premium for "the top model" over its Turbo sibling. What the ranking does establish is that ElevenLabs' voices currently sit in the top tier for listener preference, and that Turbo delivers that quality at speed — which is exactly why the Realtime launch is credible rather than just marketing. For text-to-speech work (narration, audiobooks, video voiceover), v4 and v4 Turbo remain the relevant choice; Realtime is the choice when the voice needs to hold a live conversation.</p>
+
+<h2>Mini or Max? A practical decision framework</h2>
+<p>Ask these four questions before you commit:</p>
+<ol>
+<li><b>Does the agent need to complete tasks, or just talk?</b> Pure conversation, FAQs, tutoring, characters → Mini. Anything involving tools, lookups, bookings or multi-step workflows → Max.</li>
+<li><b>How much does a wrong answer cost?</b> A character that riffs harmlessly can run on Mini. A support agent that touches orders or accounts needs Max's reasoning — and a human fallback regardless.</li>
+<li><b>How many minutes will you actually run?</b> Realtime pricing is per minute plus tokens. A low-volume prototype is cheap on either tier; a production phone line at thousands of minutes a month is where the Mini/Max price gap becomes your budget. Model it before you build — run your expected monthly minutes through our <a href="../tools/voice-cost-calculator.html">voice cost calculator</a> and compare against your current tool.</li>
+<li><b>Do you need live conversation at all?</b> Most creators don't. If you produce finished audio (videos, podcasts, audiobooks, ads), a text-to-speech model like Eleven v4 is cheaper, more controllable, and easier to edit. Realtime only earns its price when the other side talks back.</li>
+</ol>
+
+<h2>What this means if you are not a developer</h2>
+<p>You may never touch the Realtime API, but the launch still affects your tool choices in three ways:</p>
+<ul>
+<li><b>Voice agents are about to get cheaper to build, which means more of them.</b> When the stack collapses to one component, small teams and solo creators can ship voice features that previously needed a specialist. Expect voice agents on more small-business sites, and expect listeners to get pickier about which ones feel human.</li>
+<li><b>Competition is pushing quality up across the board.</b> Mistral's Voxtral 3 (October 2026) offers a voice stack that can run on a customer's own infrastructure, and OpenAI and Google compete in the same space. Rivalry like this usually means better voices and lower prices within a few quarters — avoid long annual contracts on voice tools right now unless the discount is large.</li>
+<li><b>Voice cloning and conversational agents raise the disclosure bar.</b> A voice agent that sounds human must still identify itself as AI. If you deploy one for a business, say so up front in the conversation, and check what data is recorded and where it is stored before you go live. Platforms and regulators are tightening these rules through 2026, and "it sounded real" is not a defence.</li>
+</ul>
+
+<h2>November 30 update: one month on — fully rolled out, priced, and no longer alone</h2>
+<p>A month after the announcement, Eleven Realtime has gone from launch headline to settled product. The November 2, 2026 changelog completed the rollout to every ElevenAgents workspace, and the same update shipped two things that matter to creators: SFX v3 (<code>eleven_text_to_sound_v3</code>) is now the default sound-effects model in Sound Effects, Studio and Flows, and Professional Voice Clone fine-tuning on Eleven v4 and v4 Turbo is open to every workspace rather than a select group. The pricing that was vague at launch is now a table you can budget against — $0.08 a connected minute plus the token rates above — and the small print is worth reading: idle realtime audio sessions now close after 3 minutes instead of 60 seconds, and Max is the default voice mode in the agent builder. A November 17 update added usage reporting to <code>response.done</code>, LLM tool-call usage reporting, and <code>tts.expressive_mode</code> support.</p>
+<p>The competitive picture also moved fast, which is exactly why this guide warned against long annual contracts. Microsoft shipped MAI Realtime 1, its first speech-to-speech model, on November 17 at $0.01 a minute base usage, and OpenAI added GPT-Live-1.1, its full-duplex voice model, to its API on November 19 — the single-model race is now a three-way one, and the Mini/Max capability gap (98.8% vs 75.9% on Big Bench Audio) remains the decision driver, not the launch headlines. ElevenLabs also agreed to acquire Kotoba on November 16, the Japanese voice-AI lab whose model powers Salesforce's Agentforce Voice, so expect Japanese-language gains next; and it released Scribe v3 Live Medical on November 17, a real-time speech-to-text model tuned for clinical language. One caution from the rollout notes still stands: Max is unavailable in India and Singapore data residency, and Mini is unavailable under Zero Retention Mode or HIPAA — check residency before you promise a client a tier.</p>
+<p>The bottom line for November: Realtime is no longer a launch to watch, it is a priced, generally available product with real competition. Run the four-question framework above against the published price table, test with your real calls, and let the numbers — not the November launch cycle — pick your tier.</p>
+
+<h2>Five things to check before you switch providers</h2>
+<ol>
+<li><b>Test with your real calls, not the demo.</b> Vendor demos use clean audio and friendly scripts. Record ten real customer questions — including mumbling, interruptions and accents — and run them through both tiers before deciding.</li>
+<li><b>Check the WebRTC question.</b> Reports on the launch note that anyone connecting through WebRTC will need to move to WebSockets. If you have an existing voice setup, ask your developer what that migration costs before assuming a switch is free.</li>
+<li><b>Price the full minute.</b> "Per minute plus token costs" means the headline rate is not the bill. Run a realistic week of traffic, including the model's thinking tokens on long conversations, and compare the total — not the rate card.</li>
+<li><b>Confirm language coverage for your audience.</b> "90+ languages" is a headline; check that your specific languages and accents sound natural, not just supported. Test a paragraph in each language you serve.</li>
+<li><b>Keep your exit open.</b> With models changing every quarter, prefer tools that export your voices, scripts and conversation data. The next leaderboard upset is always a few weeks away — as October's own v4 ranking shows.</li>
+</ol>
+
+<h2>How to try this yourself today</h2>
+<p>You don't need to buy anything to start learning the new landscape. First, use our <a href="../tools/text-to-speech-demo.html">live text-to-speech demo</a> to hear how today's voices handle your actual script — paste a real paragraph, not a test sentence, and listen for unnatural pauses. Then run the <a href="../tools/voice-tool-comparator.html">voice tool comparator</a> to see how ElevenLabs stacks up against Murf, Play.ht, Speechify and LOVO for your use case, and finish with the <a href="../tools/use-case-finder.html">quiz</a> if you want a ranked recommendation. If a live voice agent is genuinely what you need, start with Mini on a single low-risk use case (an FAQ assistant, for example), measure its accuracy and cost for two weeks, and only then consider Max for the tasks Mini fumbles.</p>
+
+<p>The single-model shift is real, but it is not a reason to rebuild everything you have. For finished audio, the best voice generator is still the one that sounds most human on your script at a price your project can carry. For live conversation, Eleven Realtime just lowered the barrier — and raised the bar for what callers will accept. Test on your own material, price the full minute, and let the results — not the launch headlines — pick your tool.</p>
+
+<p><a href="../index.html">← Back to AIVoiceGeneratorHub</a> · <a href="../guides/best-ai-voice-generators-2026.html">Best AI Voice Generators 2026</a> · <a href="../tools/voice-cost-calculator.html">Voice Cost Calculator</a></p>
+</article>
+</div>
+</body>
+</html>
