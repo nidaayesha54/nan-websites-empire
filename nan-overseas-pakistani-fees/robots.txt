@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nan-overseas-pakistani-fees.surge.sh/sitemap.xml
