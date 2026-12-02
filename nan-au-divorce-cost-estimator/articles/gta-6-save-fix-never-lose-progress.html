@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA 6 Save Fix: Never Lose Your Progress Again</title>
+<meta name="description" content="GTA 6 autosave is unreliable and players have lost hours of progress. Learn the manual save fix, the 15 save slots, and the habits that keep your game safe.">
+<link rel="canonical" href="https://nan-au-divorce-cost-estimator.surge.sh/articles/gta-6-save-fix-never-lose-progress.html">
+<style>
+:root{--navy:#0A1628;--navy2:#123052;--teal:#14B8A6;--teal-d:#0d9488;--ink:#1f2937;--mut:#6b7280;--bg:#f6f8fb;--card:#fff;--line:#e5e7eb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;overflow-x:hidden}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.site-header{background:linear-gradient(180deg,#0A1628,#0e2240);color:#fff;padding:.85rem 0;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px rgba(10,22,40,.3)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.brand span{color:var(--teal)}
+.nav{display:flex;align-items:center;flex-wrap:wrap}
+.nav a{color:#cbd5e1;text-decoration:none;margin-left:1.1rem;font-size:.93rem;font-weight:600;padding:.45rem .1rem}
+.nav a:hover{color:#fff}
+main{padding:0 0 2rem}
+.hero{background:linear-gradient(135deg,#0A1628 0%,#143a63 60%,#0f766e 135%);border-radius:1.1rem;color:#fff;padding:2.4rem 2rem;margin:1.8rem 0;box-shadow:0 14px 34px rgba(10,22,40,.28);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(20,184,166,.18)}
+.hero h1{color:#fff;font-size:2.05rem;margin:0 0 .55rem;line-height:1.25;letter-spacing:-.015em;border:0;padding:0}
+.hero .lede{color:#dbe4f0;font-size:1.07rem;max-width:46rem;margin:0}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.15rem}
+.hero-badges span{background:rgba(20,184,166,.14);border:1px solid rgba(20,184,166,.5);color:#a7f3d0;font-size:.84rem;font-weight:700;padding:.38rem .85rem;border-radius:999px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.6rem;margin:1.4rem 0;box-shadow:0 2px 12px rgba(10,22,40,.06)}
+.panel h2{margin-top:0;border:0;padding:0}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.field{margin:.9rem 0}
+.field label{display:block;font-weight:600;margin-bottom:.35rem}
+.field input,.field select{width:100%;min-height:48px;padding:.65rem .85rem;border:1.5px solid var(--line);border-radius:.55rem;font-size:16px;background:#fff;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(20,184,166,.18)}
+.hint{font-size:.82rem;color:var(--mut)}
+.btn{background:var(--teal);color:#fff;border:0;border-radius:.6rem;padding:.85rem 1.6rem;min-height:52px;font-size:1.02rem;font-weight:700;cursor:pointer;margin-top:.6rem;transition:background .15s,transform .1s;box-shadow:0 4px 12px rgba(20,184,166,.35)}
+.btn:hover{background:var(--teal-d)}
+.btn:active{transform:translateY(1px)}
+.result{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:.9rem;padding:1.3rem;margin:1.2rem 0}
+.result .big{font-size:1.8rem;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.result .big small{display:block;font-size:.85rem;font-weight:400;color:var(--mut);margin-top:.2rem}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:.8rem;border:1px solid var(--line);border-radius:.6rem}
+table{width:100%;min-width:36rem;border-collapse:collapse;font-size:.95rem;background:#fff}
+th,td{padding:.65rem .75rem;border-bottom:1px solid var(--line);text-align:left}
+tr:first-child th{background:#f1f5f9;color:var(--navy);font-weight:700}
+tr:nth-child(even) td{background:#f9fafb}
+td:last-child,th:last-child{text-align:right;font-weight:600}
+h2{color:var(--navy);margin-top:2.4rem;font-size:1.4rem;letter-spacing:-.01em;padding-bottom:.4rem;border-bottom:2px solid #eef2f7}
+h3{color:var(--navy);font-size:1.1rem}
+.steps{margin:2.2rem 0}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.25rem;box-shadow:0 2px 10px rgba(10,22,40,.05)}
+.step .n{display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:.4rem}
+.step h3{margin:.15rem 0 .35rem;font-size:1.02rem;border:0;padding:0}
+.step p{margin:0;font-size:.93rem;color:var(--mut)}
+.source-note{background:#f0fdfa;border:1px solid #99f6e4;border-left:4px solid var(--teal);border-radius:.6rem;padding:.9rem 1.1rem;font-size:.9rem;margin:1.6rem 0}
+.guides{margin:2.4rem 0}
+.guide-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:.7rem;padding:1.2rem 1.35rem;box-shadow:0 2px 10px rgba(10,22,40,.05)}
+.guide-card a{color:var(--navy);font-weight:700;font-size:1.06rem;text-decoration:none}
+.guide-card a:hover{color:var(--teal-d);text-decoration:underline}
+.guide-card p{margin:.35rem 0 0;font-size:.93rem;color:var(--mut)}
+.faq{margin:1rem 0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.15rem;margin:.6rem 0}
+.faq details[open]{box-shadow:0 5px 16px rgba(10,22,40,.08);border-color:#99f6e4}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:.6rem;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";color:var(--teal);font-weight:800;font-size:1.25rem;line-height:1}
+.faq details[open] summary::before{content:"3"}
+.faq details p{color:#4b5563;font-size:.94rem}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:.6rem;padding:.9rem 1.1rem;margin:1.2rem 0;font-size:.94rem}
+footer{background:linear-gradient(180deg,#0A1628,#081120);color:#94a3b8;margin-top:2.5rem;padding:2.2rem 0 1.2rem;font-size:.9rem}
+footer a{color:#cbd5e1;text-decoration:none}
+footer a:hover{color:#fff}
+footer h4{color:#fff;margin:.2rem 0 .6rem}
+.fcols{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem}
+.copy{text-align:center;margin-top:1.4rem;font-size:.8rem;color:#64748b}
+@media(max-width:720px){
+.calc-grid{grid-template-columns:1fr}
+.steps-grid{grid-template-columns:1fr}
+.fcols{grid-template-columns:1fr}
+.hero{padding:1.7rem 1.3rem;margin:1.2rem 0;border-radius:.9rem}
+.hero h1{font-size:1.55rem}
+.hero .lede{font-size:.99rem}
+.btn{width:100%}
+h2{font-size:1.22rem}
+.panel{padding:1.15rem}
+.wrap{padding:0 1rem}
+table{font-size:.88rem}
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "GTA 6 Save Fix: Never Lose Your Progress Again", "description": "GTA 6 autosave is unreliable and players have lost hours of progress. Learn the manual save fix, the 15 save slots, and the habits that keep your game safe.", "author": {"@type": "Organization", "name": "AU Divorce Cost Estimator"}, "publisher": {"@type": "Organization", "name": "AU Divorce Cost Estimator"}, "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nan-au-divorce-cost-estimator.surge.sh/articles/gta-6-save-fix-never-lose-progress.html"}}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">NAN <span>Divorce Cost Estimator</span></a>
+<nav class="nav"><a href="index.html">Calculator</a><a href="articles/divorce-cost-australia-guide.html">Guide</a></nav>
+</div></header>
+<main>
+<article>
+<div class="breadcrumb"><a href="../index.html">Home</a> &rarr; Articles &rarr; Save Fix</div>
+<h1>GTA 6 Save Fix: Never Lose Your Progress Again</h1>
+<p class="meta">December 2, 2026 &middot; 6 min read</p>
+
+<p>Grand Theft Auto 6 launched on November 19, 2026, on PlayStation 5 and Xbox Series X|S, and within days the most painful lesson of launch week was clear: the autosave cannot be trusted. Streamer JasonTheWeen lost around ten hours of progress to a crash, and he was not the only one. Players across both consoles reported the same story - a freeze in the middle of a mission, a crash back to the dashboard, and hours of play simply gone. The fix is not a patch or a setting. It is a habit: save the game yourself, after every mission, every single time.</p>
+<p>The reason is built into how GTA 6 saves. Autosave only fires after a mission ends. The Prologue never autosaves at all, and mission checkpoints do not trigger an autosave either. Worse, autosaves only appear in the Load Game menu - they never show up in the Save Game menu, so many players never even see them. If you only rely on the game to save for you, you are playing with a safety net that has holes in it.</p>
+
+<div style="border:2px solid #14B8A6;background:#0A1628;color:#ffffff;padding:18px;border-radius:10px;margin:22px 0;">
+<strong style="font-size:1.15em;">GTA 6 Download - Free Guide App</strong><br>
+Get the free GTA 6 Guide app: tips, fixes, map and news for Vice City, all in one place.
+<a href="https://nan-gta6-guide-apk.surge.sh/" style="color:#14B8A6;font-weight:bold;">Download the GTA 6 Guide app here</a>.
+The GTA 6 game itself is only on PS5 and Xbox Series X|S - this free app is a fan-made guide, not the game.
+</div>
+
+<!-- Adsterra Banner 300x250 for nidaayesha.com - verified from Nida's own dashboard 2026-10-12 -->
+<script>
+atOptions = {
+  'key' : '99bbb8d1f41996e5ce9f8c14b86321a2',
+  'format' : 'iframe',
+  'height' : 250,
+  'width' : 300,
+  'params' : {}
+};
+</script>
+<script src="https://www.highrevenueformat.com/99bbb8d1f41996e5ce9f8c14b86321a2/invoke.js"></script>
+
+<h2>How GTA 6 Saving Actually Works</h2>
+<p>GTA 6 gives you 15 manual save slots, and those slots are the only saves you fully control. A manual save records exactly where you are, right now, and it stays there until you overwrite it. An autosave, by contrast, is a single rolling record the game writes on its own schedule - after a mission ends, and only then. If the game crashes mid-mission, there is no autosave from that mission to fall back on. The last autosave is from the mission before, and everything since is lost.</p>
+<p>That is why the Load Game menu and the Save Game menu look different. Open Load Game and you will see your manual saves plus the latest autosave. Open Save Game and you will see only your manual slots. New players often open Save Game, see no autosave listed, and assume nothing was saved at all - then panic. The autosave is there, in the other menu, but it is only as fresh as the last mission you finished.</p>
+
+<h2>The Manual Save Habit</h2>
+<p>The rule is simple: after every mission, open the pause menu, go to Game, then Save Game, and save. Do it before you start the next mission, before you go exploring, and before you switch the console off. It takes about five seconds, and it is the single most valuable habit in GTA 6.</p>
+<p>Rotate two or three of the 15 slots instead of overwriting the same one every time. If a mission goes wrong - a softlock, a crash, a bad decision - you can step back to the save before it instead of replaying the last hour. And always save before a tricky mission, not after it. A save made before the hard part is worth far more than one made after the easy part, because the hard part is where crashes and softlocks strike.</p>
+
+<h2>When a Mission Gets Stuck</h2>
+<p>One launch-week problem shows exactly why manual saves matter. In an early Lucia mission, after leaving a bank, the mission can refuse to let you progress - a softlock with no way forward. The workaround is to reload your last manual save from before the mission and restart the console fully, then try the mission again from a clean state. That only works if you have a save from before the mission. Players who relied on autosave had nothing to step back to.</p>
+<p>But not every stuck mission is a bug. Some missions are money-gated: the next mission only opens once Jason and Lucia have earned enough money. That came from Rockstar North's Rob Nelson, speaking through Famitsu. If no marker appears and the next mission will not show, check your cash first. A few side jobs, banked properly, are often all it takes for the marker to appear - no reload needed.</p>
+
+<h2>Crashes That Eat Your Progress</h2>
+<p>Repeated crashes and freezes in the opening Prologue are a known launch problem on both consoles, and the Prologue is exactly the part of the game that never autosaves. That combination is what cost players whole evenings. Before you replay the Prologue, do the verified steps: install the latest game update and the PS5 system software 26.07-14.23.00, then do a full restart of the console - not rest mode, a real restart. On PS5, Safe Mode lets you Clear Cache and Rebuild Database, which has helped players with repeated freezes. On Xbox, fully quit the game before relaunching it.</p>
+<p>Then save manually the moment the Prologue ends, and keep saving after every mission. The crash fixes reduce the risk, but only a manual save protects you when a crash happens anyway.</p>
+
+<h2>The Three-Slot Rotation</h2>
+<p>Here is the routine that works: keep three slots in rotation. Slot one is your latest save. Slot two is the save before that. Slot three is the save from before the last tricky mission. After each mission, save to the next slot in turn, and the oldest of the three gets overwritten. You always have a fresh save, a recent backup, and a fallback from before the hard part.</p>
+<p>It sounds fussy, and it is - for about a week. Then it becomes automatic, the way checking your mirrors becomes automatic. And the first time a crash or a softlock eats an hour of play, you will be glad the routine was there. The players who lost ten hours did not lose them because the game is broken. They lost them because nobody told them the autosave was not enough.</p>
+
+<h2>Frequently Asked Questions</h2>
+<p><strong>Does GTA 6 autosave?</strong> Yes, but only after a mission ends - and the Prologue never autosaves. Autosaves appear only in the Load Game menu, never in the Save Game menu. Save manually after every mission instead of relying on autosave.</p>
+<p><strong>How many manual save slots are there?</strong> Fifteen. Rotate two or three of them so you always have a backup from before the last tricky mission, and save before hard missions, not just after easy ones.</p>
+<p><strong>What do I do if a mission softlocks?</strong> Reload your last manual save from before the mission and restart the console fully. If the mission still will not open, check your cash - some missions only unlock once Jason and Lucia have earned enough money.</p>
+<p><strong>Bottom line:</strong> the autosave is a backup, not a plan - save manually after every mission, rotate your slots, and never trust the Prologue to save itself. Keep the <a href="https://nan-gta6-guide-apk.surge.sh/">free GTA 6 Guide app</a> handy for the next fix, the map, and the money methods that open the missions ahead.</p>
+
+<div class="disclaimer"><strong>Disclaimer:</strong> AU Divorce Cost Estimator provides educational guides only, based on verified launch reporting as of December 2, 2026. Release plans can change; confirm details with Rockstar's own channels before making a purchase. Gameplay-style clips on our channels are AI-generated concepts, not real GTA 6 gameplay.</div>
+</article>
+</main>
+<footer><div class="wrap"><div class="fcols">
+<div><h4>NAN Divorce Cost Estimator</h4><p>Free Australian divorce cost estimator — court filing fees and legal-fee ranges for divorce, property and parenting matters.</p></div>
+<div><h4>Tools</h4><p><a href="index.html">Calculator</a></p> &middot; <a href="articles/divorce-cost-australia-guide.html">Guide</a></p></div>
+</div></div>
+<!--nan-network-links:start-->
+<section style="max-width:72rem;margin:2.5rem auto 0;padding:1.25rem 1rem 0;border-top:1px solid #e5e7eb;" aria-label="More free tools">
+<p style="font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6b7280;margin:0 0 .6rem;">More free tools</p>
+<p style="font-size:.85rem;line-height:2;color:#4b5563;margin:0;"><a href="https://nan-ae-gratuity-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">UAE Gratuity Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-ae-overtime-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">UAE Overtime Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-labour-calculators.surge.sh" style="color:#4b5563;text-decoration:none;">Labour Law Calculators</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-urage-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">Urdu Age Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-debtpayoff.surge.sh" style="color:#4b5563;text-decoration:none;">Debt Payoff Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-roimega.surge.sh" style="color:#4b5563;text-decoration:none;">ROI Calculators</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-salarytools.surge.sh" style="color:#4b5563;text-decoration:none;">Salary Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-budgettools.surge.sh" style="color:#4b5563;text-decoration:none;">Budget Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-loantools.surge.sh" style="color:#4b5563;text-decoration:none;">Loan Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-loanhub.surge.sh" style="color:#4b5563;text-decoration:none;">Loan Hub</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-investtools.surge.sh" style="color:#4b5563;text-decoration:none;">Investment Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-taxhub.surge.sh" style="color:#4b5563;text-decoration:none;">Tax Hub</a> <span style="color:#d1d5db;">·</span> <a href="https://lifecalc.surge.sh" style="color:#4b5563;text-decoration:none;">LifeCalc</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-au-baby-cost-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">Australia Baby Cost Calculator</a></p>
+</section>
+<!--nan-network-links:end-->
+<div class="wrap"><p class="copy">© 2026 NAN — Free tools for everyone. Figures are indicative estimates, not legal or financial advice.</p></div>
+</footer>
+</body>
+</html>
