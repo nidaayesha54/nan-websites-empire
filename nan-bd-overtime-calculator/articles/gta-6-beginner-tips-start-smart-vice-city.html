@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA 6 Beginner Tips: Start Smart in Vice City</title>
+<meta name="description" content="GTA 6 beginner tips for your first hours in Vice City: save manually, bank your cash, learn the wanted system, and skip the mistakes every new player makes.">
+<link rel="canonical" href="https://nan-bd-overtime-calculator.surge.sh/articles/gta-6-beginner-tips-start-smart-vice-city.html">
+<style>
+:root{--navy:#0A1628;--navy2:#123052;--teal:#14B8A6;--teal-d:#0d9488;--ink:#1f2937;--mut:#6b7280;--bg:#f6f8fb;--card:#fff;--line:#e5e7eb}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;overflow-x:hidden}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.site-header{background:linear-gradient(180deg,#0A1628,#0e2240);color:#fff;padding:.85rem 0;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px rgba(10,22,40,.3)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.brand span{color:var(--teal)}
+.nav{display:flex;align-items:center;flex-wrap:wrap}
+.nav a{color:#cbd5e1;text-decoration:none;margin-left:1.1rem;font-size:.93rem;font-weight:600;padding:.45rem .1rem}
+.nav a:hover{color:#fff}
+main{padding:0 0 2rem}
+.hero{background:linear-gradient(135deg,#0A1628 0%,#143a63 60%,#0f766e 135%);border-radius:1.1rem;color:#fff;padding:2.4rem 2rem;margin:1.8rem 0;box-shadow:0 14px 34px rgba(10,22,40,.28);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(20,184,166,.18)}
+.hero h1{color:#fff;font-size:2.05rem;margin:0 0 .55rem;line-height:1.25;letter-spacing:-.015em;border:0;padding:0}
+.hero .lede{color:#dbe4f0;font-size:1.07rem;max-width:46rem;margin:0}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.15rem}
+.hero-badges span{background:rgba(20,184,166,.14);border:1px solid rgba(20,184,166,.5);color:#a7f3d0;font-size:.84rem;font-weight:700;padding:.38rem .85rem;border-radius:999px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.6rem;margin:1.4rem 0;box-shadow:0 2px 12px rgba(10,22,40,.06)}
+.panel h2{margin-top:0;border:0;padding:0}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.field{margin:.9rem 0}
+.field label{display:block;font-weight:600;margin-bottom:.35rem}
+.field input,.field select{width:100%;min-height:48px;padding:.65rem .85rem;border:1.5px solid var(--line);border-radius:.55rem;font-size:16px;background:#fff;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(20,184,166,.18)}
+.hint{font-size:.82rem;color:var(--mut)}
+.btn{background:var(--teal);color:#fff;border:0;border-radius:.6rem;padding:.85rem 1.6rem;min-height:52px;font-size:1.02rem;font-weight:700;cursor:pointer;margin-top:.6rem;transition:background .15s,transform .1s;box-shadow:0 4px 12px rgba(20,184,166,.35)}
+.btn:hover{background:var(--teal-d)}
+.btn:active{transform:translateY(1px)}
+.result{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:.9rem;padding:1.3rem;margin:1.2rem 0}
+.result .big{font-size:1.8rem;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.result .big small{display:block;font-size:.85rem;font-weight:400;color:var(--mut);margin-top:.2rem}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:.8rem;border:1px solid var(--line);border-radius:.6rem}
+table{width:100%;min-width:36rem;border-collapse:collapse;font-size:.95rem;background:#fff}
+th,td{padding:.65rem .75rem;border-bottom:1px solid var(--line);text-align:left}
+tr:first-child th{background:#f1f5f9;color:var(--navy);font-weight:700}
+tr:nth-child(even) td{background:#f9fafb}
+td:last-child,th:last-child{text-align:right;font-weight:600}
+h2{color:var(--navy);margin-top:2.4rem;font-size:1.4rem;letter-spacing:-.01em;padding-bottom:.4rem;border-bottom:2px solid #eef2f7}
+h3{color:var(--navy);font-size:1.1rem}
+.steps{margin:2.2rem 0}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1.25rem;box-shadow:0 2px 10px rgba(10,22,40,.05)}
+.step .n{display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:.4rem}
+.step h3{margin:.15rem 0 .35rem;font-size:1.02rem;border:0;padding:0}
+.step p{margin:0;font-size:.93rem;color:var(--mut)}
+.source-note{background:#f0fdfa;border:1px solid #99f6e4;border-left:4px solid var(--teal);border-radius:.6rem;padding:.9rem 1.1rem;font-size:.9rem;margin:1.6rem 0}
+.guides{margin:2.4rem 0}
+.guide-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:.7rem;padding:1.2rem 1.35rem;box-shadow:0 2px 10px rgba(10,22,40,.05)}
+.guide-card a{color:var(--navy);font-weight:700;font-size:1.06rem;text-decoration:none}
+.guide-card a:hover{color:var(--teal-d);text-decoration:underline}
+.guide-card p{margin:.35rem 0 0;font-size:.93rem;color:var(--mut)}
+.faq{margin:1rem 0}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:.9rem 1.15rem;margin:.6rem 0}
+.faq details[open]{box-shadow:0 5px 16px rgba(10,22,40,.08);border-color:#99f6e4}
+.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;align-items:center;gap:.6rem;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";color:var(--teal);font-weight:800;font-size:1.25rem;line-height:1}
+.faq details[open] summary::before{content:"3"}
+.faq details p{color:#4b5563;font-size:.94rem}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:.6rem;padding:.9rem 1.1rem;margin:1.2rem 0;font-size:.94rem}
+footer{background:linear-gradient(180deg,#0A1628,#081120);color:#94a3b8;margin-top:2.5rem;padding:2.2rem 0 1.2rem;font-size:.9rem}
+footer a{color:#cbd5e1;text-decoration:none}
+footer a:hover{color:#fff}
+footer h4{color:#fff;margin:.2rem 0 .6rem}
+.fcols{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem}
+.copy{text-align:center;margin-top:1.4rem;font-size:.8rem;color:#64748b}
+@media(max-width:720px){
+.calc-grid{grid-template-columns:1fr}
+.steps-grid{grid-template-columns:1fr}
+.fcols{grid-template-columns:1fr}
+.hero{padding:1.7rem 1.3rem;margin:1.2rem 0;border-radius:.9rem}
+.hero h1{font-size:1.55rem}
+.hero .lede{font-size:.99rem}
+.btn{width:100%}
+h2{font-size:1.22rem}
+.panel{padding:1.15rem}
+.wrap{padding:0 1rem}
+table{font-size:.88rem}
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "GTA 6 Beginner Tips: Start Smart in Vice City", "description": "GTA 6 beginner tips for your first hours in Vice City: save manually, bank your cash, learn the wanted system, and skip the mistakes every new player makes.", "author": {"@type": "Organization", "name": "NAN Overtime Calculator BD"}, "publisher": {"@type": "Organization", "name": "NAN Overtime Calculator BD"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://nan-bd-overtime-calculator.surge.sh/articles/gta-6-beginner-tips-start-smart-vice-city.html"}}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">NAN <span>Overtime Calculator BD</span></a>
+<nav class="nav"><a href="index.html">Calculator</a><a href="articles/bangladesh-overtime-rules-guide.html">Guide</a></nav>
+</div></header>
+<main>
+<article>
+<div class="breadcrumb"><a href="../index.html">Home</a> &rarr; Articles &rarr; Beginner Tips</div>
+<h1>GTA 6 Beginner Tips: Start Smart in Vice City</h1>
+<p class="meta">December 5, 2026 &middot; 6 min read</p>
+
+<p>Grand Theft Auto 6 launched on November 19, 2026, on PlayStation 5 and Xbox Series X|S, and the first hours in Vice City decide how smooth the next fifty will be. The game does not teach you its most important systems: it never tells you the autosave is unreliable, never warns you that pocket cash vanishes when you die, and never explains that some missions wait on your bank balance. New players learn these lessons the expensive way, by losing hours of progress. This guide covers the seven things to do first, so your start is smart instead of sorry.</p>
+<p>First, the basics, so nothing else here surprises you. GTA 6 costs $79.99 for the Standard edition and $99.99 for the Ultimate edition, the install is 212 GB, and it unlocks at midnight local time in your store region. There is no PC version at launch and no PC date has been announced, so any PC download offer is a scam. The game runs at 30 frames per second on every console, with no 60 fps mode, and the story follows Jason Duval and Lucia Caminos across Vice City and the wider state of Leonida. Keep those facts in mind and the rest will make sense.</p>
+
+<div style="border:2px solid #14B8A6;background:#0A1628;color:#ffffff;padding:18px;border-radius:10px;margin:22px 0;">
+<strong style="font-size:1.15em;">GTA 6 Download - Free Guide App</strong><br>
+Get the free GTA 6 Guide app: tips, fixes, map and news for Vice City, all in one place.
+<a href="https://nan-gta6-guide-apk.surge.sh/" style="color:#14B8A6;font-weight:bold;">Download the GTA 6 Guide app here</a>.
+The GTA 6 game itself is only on PS5 and Xbox Series X|S - this free app is a fan-made guide, not the game.
+</div>
+
+<!-- Adsterra Banner 300x250 for nidaayesha.com - verified from Nida's own dashboard 2026-10-12 -->
+<script>
+atOptions = {
+  'key' : '99bbb8d1f41996e5ce9f8c14b86321a2',
+  'format' : 'iframe',
+  'height' : 250,
+  'width' : 300,
+  'params' : {}
+};
+</script>
+<script src="https://www.highrevenueformat.com/99bbb8d1f41996e5ce9f8c14b86321a2/invoke.js"></script>
+
+<h2>1. Save Manually After Every Mission</h2>
+<p>This is the single most important habit in the game. Autosave only fires after a mission ends, the Prologue never triggers it at all, and autosaves only appear in the Load Game menu, never in Save Game. Players have lost hours to crashes because they trusted a system that was never going to protect them. After every mission, open the Pause menu, go to Game, then Save Game, and save by hand. You have 15 manual slots: rotate two or three so a bad save never traps you. Keep a separate save before any tricky mission, too. If a mission softlocks, reloading your last manual save is the fix — but only if the save exists.</p>
+
+<h2>2. Bank Your Cash Early</h2>
+<p>You can only carry $20,000 in your pocket, and pocket cash is lost when you die or get arrested. It also does not carry into Chapter 2. Open the BuckMe bank account when the "Buck Me" mission offers it, and deposit at any of the 454 ATMs around Leonida after every big score. Spare cash can also be stashed under the floorboards in Jason's bedroom. Banking is not a chore: it keeps an evening's earnings safe from a death screen. Do it early and often, and never walk around with a full wallet.</p>
+
+<h2>3. Learn the Wanted System Before You Need It</h2>
+<p>The wanted system in GTA 6 works on what the cops actually witness. There is no magic GPS tracking you across the map: break line of sight and you can slip away, and a quiet job draws far less heat than a loud one. That changes how you play. Plan your exits, avoid crimes in front of witnesses, and remember that getting away is usually about distance and cover, not speed. Players who treat the wanted system like the old games, where the whole map knew instantly, waste time running from cops who never saw them in the first place.</p>
+
+<h2>4. Character Switching Unlocks in Chapter 2</h2>
+<p>Free switching between Jason and Lucia unlocks only after the "Breakfast Run" mission in Chapter 2. After that, hold Right on the D-pad to open the Partner Menu, then press R1 on PS5 or RB on Xbox. Before that point the story picks the character for you, and some missions lock one character entirely. If a portrait looks greyed out, your partner is busy, for example riding in a RydeMe, so wait and try again. Do not waste time hunting for a switch option that has not unlocked yet: play the story to "Breakfast Run" and it opens on its own.</p>
+
+<h2>5. Missions Can Be Money-Gated</h2>
+<p>If the next mission marker simply is not there, check your cash before you assume the game is broken. Some missions only open once Jason and Lucia have earned enough money, so a missing marker is often a gate, not a bug. Earn first, then look again: side jobs, treasure dives, and jewelry robberies all count toward the total. This is also why banking matters. The gate counts what you have earned, and money lost to a death or an arrest is money you have to earn again. Keep your balance healthy and the story keeps moving.</p>
+
+<h2>6. Change the Right Settings First</h2>
+<p>You cannot raise the frame rate, but you can make the game feel better. On PS5, clear the cache and turn off HDCP in the system settings if the game stutters. On Xbox, enable VRR and set the display to 120Hz, which makes frame drops less noticeable. In the game itself, try the motion blur slider low and then high, pull the camera back to the far view, and slow the camera speed if the movement makes you queasy. Sit further from the TV, keep a light on in the room, and play in shorter sessions. None of this changes the 30 fps cap, but it changes how the 30 fps feels, and that is what your first week is really about.</p>
+
+<h2>7. Spend Your First Hours Exploring, Not Shopping</h2>
+<p>Vice City has around 70 clothing stores, radio stations to find, fishing spots, pool halls, and side jobs scattered across Leonida, and the temptation is to buy everything in sight. Do not. Early cash belongs in the bank, not in a wardrobe, because the mission gates do not care how good you look. Use RydeMe, taxis, buses, and trains to learn the map instead: fast travel is cheap, the city is huge, and knowing where things are saves more time than any purchase. Explore first, earn steadily, and spend later, when your balance can take it.</p>
+
+<h2>Frequently Asked Questions</h2>
+<p><strong>Can I play GTA 6 on PC?</strong> No, there is no PC version at launch and no PC date has been announced. The game runs only on PlayStation 5 and Xbox Series X|S, and any PC download link is a scam.</p>
+<p><strong>Why does my game show a padlock?</strong> GTA 6 unlocks at midnight local time in your store region. Do not delete the 212 GB install. Sign in to the account that bought it and use Restore License on PS5.</p>
+<p><strong>How do I avoid losing progress?</strong> Save manually after every mission, rotate two or three of your 15 slots, and keep a separate save before tricky missions. Autosave alone will not protect you.</p>
+<p><strong>Bottom line:</strong> save by hand, bank your cash, learn the wanted system, and let the story unlock switching and missions in its own time. Keep the <a href="https://nan-gta6-guide-apk.surge.sh/">free GTA 6 Guide app</a> in your pocket for the map, the fixes, and the money methods that come next.</p>
+
+<div class="disclaimer"><strong>Disclaimer:</strong> NAN Overtime Calculator BD provides educational guides only, based on verified launch reporting as of December 5, 2026. Release plans can change; confirm details with Rockstar's own channels before making a purchase. Gameplay-style clips on our channels are AI-generated concepts, not real GTA 6 gameplay.</div>
+</article>
+</main>
+<footer><div class="wrap"><div class="fcols">
+<div><h4>NAN Overtime Calculator BD</h4><p>Free Bangladesh overtime pay calculator — compute double-rate OT pay under the Bangladesh Labour Act 2006 with the ÷208 formula, limits and FAQs set out in the Act.</p></div>
+<div><h4>Tools</h4><p><a href="index.html">Overtime Calculator</a></p> &middot; <a href="articles/bangladesh-overtime-rules-guide.html">Guide</a></p></div>
+</div></div>
+<!--nan-network-links:start-->
+<section style="max-width:72rem;margin:2.5rem auto 0;padding:1.25rem 1rem 0;border-top:1px solid #e5e7eb;" aria-label="More free tools">
+<p style="font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6b7280;margin:0 0 .6rem;">More free tools</p>
+<p style="font-size:.85rem;line-height:2;color:#4b5563;margin:0;"><a href="https://nan-bd-gratuity-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">BD Gratuity Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-labour-calculators.surge.sh" style="color:#4b5563;text-decoration:none;">Labour Law Calculators</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-eobi-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">EOBI Pension Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-urage-calculator.surge.sh" style="color:#4b5563;text-decoration:none;">Urdu Age Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-debtpayoff.surge.sh" style="color:#4b5563;text-decoration:none;">Debt Payoff Calculator</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-roimega.surge.sh" style="color:#4b5563;text-decoration:none;">ROI Calculators</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-salarytools.surge.sh" style="color:#4b5563;text-decoration:none;">Salary Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-budgettools.surge.sh" style="color:#4b5563;text-decoration:none;">Budget Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-loantools.surge.sh" style="color:#4b5563;text-decoration:none;">Loan Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-loanhub.surge.sh" style="color:#4b5563;text-decoration:none;">Loan Hub</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-investtools.surge.sh" style="color:#4b5563;text-decoration:none;">Investment Tools</a> <span style="color:#d1d5db;">·</span> <a href="https://nan-taxhub.surge.sh" style="color:#4b5563;text-decoration:none;">Tax Hub</a> <span style="color:#d1d5db;">·</span> <a href="https://lifecalc.surge.sh" style="color:#4b5563;text-decoration:none;">LifeCalc</a></p>
+</section>
+<!--nan-network-links:end-->
+<div class="wrap"><p class="copy">© 2026 NAN — Free tools for everyone. Figures are indicative estimates, not legal or financial advice.</p></div>
+</footer>
+</body>
+</html>
