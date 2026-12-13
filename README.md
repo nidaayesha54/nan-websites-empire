@@ -13,6 +13,12 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[AI Video Tools](https://nan-aivideotools.surge.sh)** — Free AI video generation guides, cost calculators & tool comparisons
 - **[Creator Calculators](https://nan-creatorcalcs.surge.sh)** — YouTube Shorts pay calculator, sponsorship pricing & creator-fund guides
 
+## 🧰 More Free Tools From the Network
+
+- **[Umbrella Insurance Guide 2026](https://nan-umbrellains.surge.sh/)** — How much umbrella coverage you need beyond home and auto policies, with cost examples
+- **[Free Vet Cost Estimator 2026](https://nan-vetcost.surge.sh/)** — Vet visit and pet care prices across the USA before you book
+- **[AI Video Effects 2026](https://nan-videoeffects.surge.sh/)** — Free guides, a prompt generator, and tool comparisons for AI video effects
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
