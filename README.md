@@ -19,6 +19,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[Free Vet Cost Estimator 2026](https://nan-vetcost.surge.sh/)** — Vet visit and pet care prices across the USA before you book
 - **[AI Video Effects 2026](https://nan-videoeffects.surge.sh/)** — Free guides, a prompt generator, and tool comparisons for AI video effects
 
+- **[Bangladesh Overtime Calculator 2026](https://nan-bd-overtime-calculator.surge.sh/)** — Overtime pay calculator under the Bangladesh Labour Act
+- **[UK Statutory Guarantee Pay Calculator 2026](https://nan-uk-guarantee-pay.surge.sh/)** — Lay-off and short-time guarantee pay for UK workers
+- **[Saudi End of Service Calculator 2026](https://nan-sa-end-of-service.surge.sh/)** — EOSB gratuity calculator under Saudi Labor Law
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
