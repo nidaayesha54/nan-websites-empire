@@ -23,6 +23,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[UK Statutory Guarantee Pay Calculator 2026](https://nan-uk-guarantee-pay.surge.sh/)** — Lay-off and short-time guarantee pay for UK workers
 - **[Saudi End of Service Calculator 2026](https://nan-sa-end-of-service.surge.sh/)** — EOSB gratuity calculator under Saudi Labor Law
 
+- **[Free Color Picker, HEX to RGB Converter & Palette Tool](https://nan-colortools.surge.sh/)** — Pick colors, convert HEX/RGB/HSL and build palettes in your browser
+- **[Today's Date, Hijri Date & World Clock Online](https://nan-datetime.surge.sh/)** — Today's date, Hijri calendar date and world clock times at a glance
+- **[Free Online Poster Maker](https://nan-postermaker.surge.sh/)** — Design flyers and posters fast with free templates
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
