@@ -27,6 +27,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[Today's Date, Hijri Date & World Clock Online](https://nan-datetime.surge.sh/)** — Today's date, Hijri calendar date and world clock times at a glance
 - **[Free Online Poster Maker](https://nan-postermaker.surge.sh/)** — Design flyers and posters fast with free templates
 
+- **[Federal Careers USA — NAN Jobs Portal](https://nan-federalcareers.surge.sh/)** — US federal career guides, job categories and application help
+- **[State Government Jobs USA — NAN Jobs Portal](https://nan-stategovtjobs.surge.sh/)** — State-by-state government job listings and how to apply
+- **[USA Federal Jobs 2026 — NAN Jobs Portal](https://nan-usafederaljobs.surge.sh/)** — Federal job openings, agencies and hiring guides for 2026
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
