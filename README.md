@@ -31,6 +31,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[State Government Jobs USA — NAN Jobs Portal](https://nan-stategovtjobs.surge.sh/)** — State-by-state government job listings and how to apply
 - **[USA Federal Jobs 2026 — NAN Jobs Portal](https://nan-usafederaljobs.surge.sh/)** — Federal job openings, agencies and hiring guides for 2026
 
+- **[Free Developer Tools Online — JSON, Base64, Regex](https://devtoolsfree.surge.sh/)** — JSON formatter, Base64 encoder/decoder, color picker and regex tester with live highlighting, no signup
+- **[LifeCalc — Free Online Calculators for Everyday Life](https://lifecalc.surge.sh/)** — Age, BMI, sleep cycle, discount and tip-splitter calculators with instant results
+- **[LunchPlan — Free Weekly School Lunch Planner for Parents](https://lunchplan.surge.sh/)** — Plan a week of healthy school lunches with a nut-free toggle, kid-approved ideas and an auto grocery list
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
