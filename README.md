@@ -35,6 +35,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[LifeCalc — Free Online Calculators for Everyday Life](https://lifecalc.surge.sh/)** — Age, BMI, sleep cycle, discount and tip-splitter calculators with instant results
 - **[LunchPlan — Free Weekly School Lunch Planner for Parents](https://lunchplan.surge.sh/)** — Plan a week of healthy school lunches with a nut-free toggle, kid-approved ideas and an auto grocery list
 
+- **[Free AI Singing Voice Generator & Song Tools](https://nan-aisinging.surge.sh/)** — AI singing voices, lyric writers and song builders, free to try
+- **[Free AI Video Editor — Trim, Caption & Edit Online](https://nan-aivideoeditor.surge.sh/)** — Browser-based AI video editing guides, caption and trim tools
+- **[AI Video Maker Hub — Best Free AI Video Generators](https://nan-aivideomaker.surge.sh/)** — Compare free AI video makers and turn prompts into videos
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
