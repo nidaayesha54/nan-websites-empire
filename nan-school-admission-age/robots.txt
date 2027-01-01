@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nan-school-admission-age.surge.sh/sitemap.xml
