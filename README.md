@@ -39,6 +39,10 @@ A network of AI-powered websites, tools, and content properties built by **NAN M
 - **[Free AI Video Editor — Trim, Caption & Edit Online](https://nan-aivideoeditor.surge.sh/)** — Browser-based AI video editing guides, caption and trim tools
 - **[AI Video Maker Hub — Best Free AI Video Generators](https://nan-aivideomaker.surge.sh/)** — Compare free AI video makers and turn prompts into videos
 
+- **[Free Business Logo Maker — Industry Templates & SVG](https://nan-bizlogo.surge.sh/)** — Create a business logo with industry templates and export it as SVG
+- **[Boat Insurance Cost Estimator & Guides](https://nan-boatins.surge.sh/)** — Estimate boat insurance costs and compare coverage options before you buy
+- **[Free Budget Planner & 50/30/20 Calculator](https://nan-budgettools.surge.sh/)** — Plan a monthly budget with the 50/30/20 rule and free calculators
+
 ## 📁 What's in this repo
 
 Static article libraries, niche research, and build notes powering the content network behind the flagship sites above.
